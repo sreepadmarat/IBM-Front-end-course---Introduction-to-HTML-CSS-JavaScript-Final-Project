@@ -1,2 +1,12 @@
-# IBM-Front-end-course---Introduction-to-HTML-CSS-JavaScript-Final-Project
-Introduction to HTML, CSS, &amp; JavaScript Final Project
+# Portfolio Project
+
+This repository contains my personal portfolio website created as part of the course project.
+
+The website includes:
+- Home page with navigation bar
+- About Me section
+- Skills with images
+- Project showcase
+- Recommendations with live submission feature
+
+Open index.html in any browser to view the portfolio.
